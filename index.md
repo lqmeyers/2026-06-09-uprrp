@@ -9,10 +9,10 @@ country: "pr"      # lowercase two-letter ISO country code such as "fr" (see htt
 language: "en"     # lowercase two-letter ISO language code such as "fr" (see https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) for the workshop
 latitude: "18.404313"        # decimal latitude of workshop venue (use https://www.latlong.net/)
 longitude: "-66.046312"       # decimal longitude of the workshop venue (use https://www.latlong.net)
-humandate: "Jun 4-10, 2025"    # human-readable dates for the workshop (e.g., "Feb 17-18, 2020")
-humantime: "1:00-4:30 PM AST"    # human-readable times for the workshop e.g., "9:00 am - 4:30 pm CEST (7:00 am - 2:30 pm UTC)"
-startdate: 2025-06-04      # machine-readable start date for the workshop in YYYY-MM-DD format like 2015-01-01
-enddate: 2025-06-10        # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
+humandate: "Jun 9-11, 2026"    # human-readable dates for the workshop (e.g., "Feb 17-18, 2020")
+humantime: "9:00 AM - 3:00 PM AST"    # human-readable times for the workshop e.g., "9:00 am - 4:30 pm CEST (7:00 am - 2:30 pm UTC)"
+startdate: 2026-06-09      # machine-readable start date for the workshop in YYYY-MM-DD format like 2015-01-01
+enddate: 2026-06-11        # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
 instructor: ["Luke Meyers", "Remi Megret", "Josue Rodriguez"] # boxed, comma-separated list of instructors' names as strings, like ["Kay McNulty", "Betty Jennings", "Betty Snyder"]
 helper: ["Kenjiro Garcia", "Pablo Torres", "Miguel Costas"]     # boxed, comma-separated list of helpers' names, like ["Marlyn Wescoff", "Fran Bilas", "Ruth Lichterman"]
 email: ["luke.meyers@upr.edu"]
