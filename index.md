@@ -14,7 +14,7 @@ humantime: "9:00 AM - 3:00 PM AST"    # human-readable times for the workshop e.
 startdate: 2026-06-09      # machine-readable start date for the workshop in YYYY-MM-DD format like 2015-01-01
 enddate: 2026-06-11        # machine-readable end date for the workshop in YYYY-MM-DD format like 2015-01-02
 instructor: ["Luke Meyers", "Remi Megret", "Josue Rodriguez"] # boxed, comma-separated list of instructors' names as strings, like ["Kay McNulty", "Betty Jennings", "Betty Snyder"]
-helper: ["Kenjiro Garcia", "Pablo Torres", "Miguel Costas"]     # boxed, comma-separated list of helpers' names, like ["Marlyn Wescoff", "Fran Bilas", "Ruth Lichterman"]
+helper: ["Pablo Torres", "Miguel Costas","Kenjiro Garcia"]     # boxed, comma-separated list of helpers' names, like ["Marlyn Wescoff", "Fran Bilas", "Ruth Lichterman"]
 email: ["luke.meyers@upr.edu"]
 collaborative_notes:  # optional: URL for the workshop collaborative notes, e.g. an Etherpad or Google Docs document (e.g., https://pad.carpentries.org/2015-01-01-euphoria)
 eventbrite:           # optional: alphanumeric key for Eventbrite registration, e.g., "1234567890AB" (if Eventbrite is being used)
